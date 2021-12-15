@@ -8,9 +8,13 @@ https://www.cygwin.com/
 3. Open Cygwin terminal.
 
 `git clone https://www.github.com/lwvmobile/edacs-fm`
+
 `cd edacs-fm`
+
 `chmod +x cygwin-build.sh`
+
 `./cygwin-build.sh`
+
 `./start-control-rtlfm-cygwin.sh`
 
 Enjoy!
